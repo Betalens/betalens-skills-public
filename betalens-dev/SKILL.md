@@ -13,6 +13,7 @@ Use this skill for work in a Betalens checkout or when answering questions about
 - Read the target checkout's documentation and source before relying on an API signature. The checkout is authoritative when this skill and the code disagree.
 - Keep database assumptions explicit. Research APIs and the tables available in a user's database may have different contracts; do not infer schema compatibility from a successful connection or table creation.
 - Keep credentials, private configuration, machine paths, local data, and research outputs outside source files and generated examples. Use the repository's supported external configuration mechanism without printing secret values.
+- Put all new temporary operations scripts, incident repairs, historical backfills and migration runners in `betalens-skills-public/betalens-maintenance/scripts/`. Use [the maintenance skill](../betalens-maintenance/SKILL.md) when available; keep private inputs and receipts external. Business packages must not import these tools.
 - Prefer focused tests for the behavior changed. Do not run data-intensive research or connect to a live database unless the task calls for it.
 
 ## Core API Notes

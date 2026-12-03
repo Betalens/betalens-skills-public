@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-03",
+  "files": [
+    {
+      "old": "betalens-db-manager/src/betalens_db_manager/listing_pause_observations.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/betalens_ops/listing_pause_observations.py",
+      "kind": "maintenance_module",
+      "before_sha256": "69bafcc59fb7d5be4de110ba5218d51057791b2a32bbdef5d923adfb32c94891",
+      "after_sha256": "d4a7bb27b0c60516b016af919853092a90b5b6c887016adc4606a3a3e08ed647"
+    },
+    {
+      "old": "betalens-db-manager/src/betalens_db_manager/industry_version_repair.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/betalens_ops/industry_version_repair.py",
+      "kind": "maintenance_module",
+      "before_sha256": "20169c131b4917cc0075222bb1f19bde760bd5187936caea1c2cb82065d175d7",
+      "after_sha256": "b916b14a437c795206a165b01d71ff319a356966e0e13bb6dcc0836946a88efd"
+    },
+    {
+      "old": "betalens-db-manager/src/betalens_db_manager/industry_history.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/betalens_ops/industry_history.py",
+      "kind": "maintenance_module",
+      "before_sha256": "bcc4b8910358a337b156321c2810388a39a439bb2796f07ae67f8ff27d163641",
+      "after_sha256": "28f3d92b4e8d268d7f29633a74e57cedbc07c2849672b7401f904c5eec52bd32"
+    },
+    {
+      "old": "betalens-db-manager/src/betalens_db_manager/nav_repair.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/betalens_ops/nav_repair.py",
+      "kind": "maintenance_module",
+      "before_sha256": "f4b0593864e9ae7917cca2d22b97148c282ba413691fb91324c263d0856423ad",
+      "after_sha256": "adf2ddbf9716d6fc0bf5eb62e7708c49a599ab79f468b500719dc017f7b3d997"
+    },
+    {
+      "old": "betalens-db-manager/src/betalens_db_manager/config_migration.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/betalens_ops/config_migration.py",
+      "kind": "maintenance_module",
+      "before_sha256": "0fcce6d89518455b7d05ff9f0458f2798f2242068f69615aa3afecc069ebf32e",
+      "after_sha256": "f5c2a1f3c366f473253da926705517bd1fdf07b32e2daf6c483d84c998e79035"
+    },
+    {
+      "old": "betalens-db-manager/src/betalens_db_manager/deployment_preview.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/betalens_ops/deployment_preview.py",
+      "kind": "maintenance_module",
+      "before_sha256": "64efb1ed255bd96deb3834d2bcdb66c177c85549cdf65785a87c12bef9436020",
+      "after_sha256": "ed55b3a69edc515626ca47bec68a880a28aced8a044e221841b427c63b3fb2d3"
+    },
+    {
+      "old": "betalens-db-manager/src/betalens_db_manager/ch_repartition.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/betalens_ops/ch_repartition.py",
+      "kind": "maintenance_module",
+      "before_sha256": "52dff6a08f4e50e8f6e114038f3479dc76f88bc51dbd62eb5c4b5c885c4ad61b",
+      "after_sha256": "f7579f9c43a62cb632c79fd55a8b4eab4855471d78bd2ab2e7c6d06d72f86f56"
+    },
+    {
+      "old": "betalens-db-manager/src/betalens_db_manager/migration.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/betalens_ops/migration.py",
+      "kind": "maintenance_module",
+      "before_sha256": "d8861a35a224b416895941fe1a01ef7317c9fd456966a1baee7199855aae8a73",
+      "after_sha256": "9948e060e31d7c542d6a151e88107a21ef65ee80b08949790a740bc2a13aa34b"
+    },
+    {
+      "old": "betalens-db-manager/src/betalens_db_manager/suspension_migration.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/betalens_ops/suspension_migration.py",
+      "kind": "maintenance_module",
+      "before_sha256": "806587303bcf7fc55fa34b5c559fb27dd053486b48d5908301de183debbcda78",
+      "after_sha256": "b54d0174efb336c0ebfe11a7f2fd687e921b8a6310e9f83acd39f824b0d174d3"
+    },
+    {
+      "old": "betalens-db-manager/src/betalens_db_manager/suspension_retirement.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/betalens_ops/suspension_retirement.py",
+      "kind": "maintenance_module",
+      "before_sha256": "d7a2a73c825b0437377b4acd89da87e0dd9196b9467f3567fd8d27ffdabb256d",
+      "after_sha256": "69e0e0d235bdaaeaaa60db4e11081d2c7f5b4972f8c185b8c6adcefce10ae2eb"
+    },
+    {
+      "old": "betalens-db-manager/src/betalens_db_manager/credential_audit.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/betalens_ops/credential_audit.py",
+      "kind": "maintenance_module",
+      "before_sha256": "3cfe32961ec3d43840a0ed3089d558240b0ca3153bc938f74f479250a27563b7",
+      "after_sha256": "8db936d2b8486754bcc088f0f435dac6b66e6798d401076236d7b3f21b129915"
+    },
+    {
+      "old": "betalens-db-manager/scripts/apply_listing_pause_observations.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/apply_listing_pause_observations.py",
+      "kind": "db_manager_script",
+      "before_sha256": "07444699752516e2e4742e407e9cf54d4d553f264cd29f1c04b624dcf9ce8238",
+      "after_sha256": "7887314475ec9cba26dca874c137c747b25e38675801488df22c74f5fe775138"
+    },
+    {
+      "old": "betalens-db-manager/scripts/audit_industry_labels.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/audit_industry_labels.py",
+      "kind": "db_manager_script",
+      "before_sha256": "db02930b2c30f1ad282a8abb2edb4d671b2d94f376f2bd7b271c1547dd316c9f",
+      "after_sha256": "db02930b2c30f1ad282a8abb2edb4d671b2d94f376f2bd7b271c1547dd316c9f"
+    },
+    {
+      "old": "betalens-db-manager/scripts/audit_source_samples.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/audit_source_samples.py",
+      "kind": "db_manager_script",
+      "before_sha256": "a0eb0caeb129b6916c55fa2d46b0737631815976e1739768b399a207899fb014",
+      "after_sha256": "a0eb0caeb129b6916c55fa2d46b0737631815976e1739768b399a207899fb014"
+    },
+    {
+      "old": "betalens-db-manager/scripts/extract_industry_history.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/extract_industry_history.py",
+      "kind": "db_manager_script",
+      "before_sha256": "f8573eac7a706ea58b78bb5d7ea6cc2ce8ebe699cc6de0607fd1a78151ee8a26",
+      "after_sha256": "f8573eac7a706ea58b78bb5d7ea6cc2ce8ebe699cc6de0607fd1a78151ee8a26"
+    },
+    {
+      "old": "betalens-db-manager/scripts/import_industry_history.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/import_industry_history.py",
+      "kind": "db_manager_script",
+      "before_sha256": "c49619ecb43cda7a5bb366ec065c0a7be2bc6fd27bc32e68aaf4ae8f4d23f6f2",
+      "after_sha256": "ad6e229d6054e7d0fcc250d9e4693d7e39d60177944144aa083b4d0317ca8b6a"
+    },
+    {
+      "old": "betalens-db-manager/scripts/install_research_query_index.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/install_research_query_index.py",
+      "kind": "db_manager_script",
+      "before_sha256": "953471f51c69359fda8180b6f9bea205630ef1b273565a45d9680c4050aa58a3",
+      "after_sha256": "953471f51c69359fda8180b6f9bea205630ef1b273565a45d9680c4050aa58a3"
+    },
+    {
+      "old": "betalens-db-manager/scripts/migrate_existing.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/migrate_existing.py",
+      "kind": "db_manager_script",
+      "before_sha256": "5937150e0c801a598a132d60d0b06b5c8fba2785c28d31342a3380dac91c9e8f",
+      "after_sha256": "5937150e0c801a598a132d60d0b06b5c8fba2785c28d31342a3380dac91c9e8f"
+    },
+    {
+      "old": "betalens-db-manager/scripts/migrate_plan_storage.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/migrate_plan_storage.py",
+      "kind": "db_manager_script",
+      "before_sha256": "6dca460c93ae09ba895b51dfbb5fded3860a8242dcee9013fc8ec7f1bbb69d1b",
+      "after_sha256": "6dca460c93ae09ba895b51dfbb5fded3860a8242dcee9013fc8ec7f1bbb69d1b"
+    },
+    {
+      "old": "betalens-db-manager/scripts/prepare_performance_profile.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/prepare_performance_profile.py",
+      "kind": "db_manager_script",
+      "before_sha256": "ccbb97a2ff5ebe522c96dd919bb587ac7a4019b10c6e86f214f6186d2c8a41eb",
+      "after_sha256": "ccbb97a2ff5ebe522c96dd919bb587ac7a4019b10c6e86f214f6186d2c8a41eb"
+    },
+    {
+      "old": "betalens-db-manager/scripts/probe_industry_history.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/probe_industry_history.py",
+      "kind": "db_manager_script",
+      "before_sha256": "46c1fc462f0b50edd50a5cdac54fbfc2bca1c1944bcb44410e4f37fa97ec73d4",
+      "after_sha256": "46c1fc462f0b50edd50a5cdac54fbfc2bca1c1944bcb44410e4f37fa97ec73d4"
+    },
+    {
+      "old": "betalens-db-manager/scripts/probe_mapping_contracts.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/probe_mapping_contracts.py",
+      "kind": "db_manager_script",
+      "before_sha256": "c0ec532f0f692c691e1a1da90cc3cb310f8314ca767d16f360a48bc7841aba56",
+      "after_sha256": "e555928e66fa3df353d28a77250120bc8c50369dc0d207216e94f45d15004cce"
+    },
+    {
+      "old": "betalens-db-manager/scripts/production_recipe.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/production_recipe.py",
+      "kind": "db_manager_script",
+      "before_sha256": "55f70fb22a60c0fc45d286d5667bbabb9f60fabee8f464cf69fb1521b80bbeab",
+      "after_sha256": "55f70fb22a60c0fc45d286d5667bbabb9f60fabee8f464cf69fb1521b80bbeab"
+    },
+    {
+      "old": "betalens-db-manager/scripts/production_verify_readback.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/production_verify_readback.py",
+      "kind": "db_manager_script",
+      "before_sha256": "9ff24f9b1c02f192d0b2cdc099471eac4f18a1c538b7fa573d7005a49c9182ed",
+      "after_sha256": "9ff24f9b1c02f192d0b2cdc099471eac4f18a1c538b7fa573d7005a49c9182ed"
+    },
+    {
+      "old": "betalens-db-manager/scripts/repair_field_verification.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/repair_field_verification.py",
+      "kind": "db_manager_script",
+      "before_sha256": "5b3c61400101a5c41b9e2c630fe895fc14954485ab70f26eaeb304b29dffbc54",
+      "after_sha256": "5b3c61400101a5c41b9e2c630fe895fc14954485ab70f26eaeb304b29dffbc54"
+    },
+    {
+      "old": "betalens-db-manager/scripts/repair_fund_profile_samples.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/repair_fund_profile_samples.py",
+      "kind": "db_manager_script",
+      "before_sha256": "63d0c2b7211d81b60436da9a77d505acc69eb765aa738ea5b60c2c31aa674da7",
+      "after_sha256": "63d0c2b7211d81b60436da9a77d505acc69eb765aa738ea5b60c2c31aa674da7"
+    },
+    {
+      "old": "betalens-db-manager/scripts/repair_index_snapshot_proofs.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/repair_index_snapshot_proofs.py",
+      "kind": "db_manager_script",
+      "before_sha256": "76ed02c784e842c360cd9c69285537d2bc67664e01f5f4618b6c5051f37217ab",
+      "after_sha256": "76ed02c784e842c360cd9c69285537d2bc67664e01f5f4618b6c5051f37217ab"
+    },
+    {
+      "old": "betalens-db-manager/scripts/repair_industry_quality.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/repair_industry_quality.py",
+      "kind": "db_manager_script",
+      "before_sha256": "d547438a761647c57072d2982d5e40fdb78c8902f59f6a8af29ca49b70064485",
+      "after_sha256": "cd980645b38b1428636a35ad94f0eb39a7938919168113c35cab49b1844c3ee2"
+    },
+    {
+      "old": "betalens-db-manager/scripts/repair_industry_version_labels.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/repair_industry_version_labels.py",
+      "kind": "db_manager_script",
+      "before_sha256": "ffe1e8a43eff352ba5c0497e8a8804cae960f9e4287094730804b83bd3cce5e1",
+      "after_sha256": "2eee9d02a471c73ff2481570dadf4f03d755e824c9126ef9dfd6a2621273b0f1"
+    },
+    {
+      "old": "betalens-db-manager/scripts/run_initial_load.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/run_initial_load.py",
+      "kind": "db_manager_script",
+      "before_sha256": "270d340d6f0d70ef15d4670eed479ed7752daa6623807bd7841a0354eeb3e453",
+      "after_sha256": "270d340d6f0d70ef15d4670eed479ed7752daa6623807bd7841a0354eeb3e453"
+    },
+    {
+      "old": "betalens-db-manager/scripts/validate_industry_pipeline.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/validate_industry_pipeline.py",
+      "kind": "db_manager_script",
+      "before_sha256": "5c513019c0bc756995ba5e938f2afb35645456903bb194ff486f18dcdc5ba3aa",
+      "after_sha256": "5c513019c0bc756995ba5e938f2afb35645456903bb194ff486f18dcdc5ba3aa"
+    },
+    {
+      "old": "betalens-db-manager/scripts/verify_current_coverage.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/db_manager/verify_current_coverage.py",
+      "kind": "db_manager_script",
+      "before_sha256": "bf7c18da1856061199c3fd2bcdcd43bc65d25b4bcff13405a97f0a6a16707de5",
+      "after_sha256": "bf7c18da1856061199c3fd2bcdcd43bc65d25b4bcff13405a97f0a6a16707de5"
+    },
+    {
+      "old": "betalens-factor/tools/database_acceptance/audit.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/database_acceptance/audit.py",
+      "kind": "acceptance_script",
+      "before_sha256": "08d8dcc776ea7a0e2bc8df6503296e038182af4d4582e462e49c53f9663a118a",
+      "after_sha256": "08d8dcc776ea7a0e2bc8df6503296e038182af4d4582e462e49c53f9663a118a"
+    },
+    {
+      "old": "betalens-factor/tools/database_acceptance/common.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/database_acceptance/common.py",
+      "kind": "acceptance_script",
+      "before_sha256": "c9579422e34794046c30fbbc3ebcd93339f5fc109d209fa938b87cf6d477e574",
+      "after_sha256": "a4eca290e7a5ed5f4ade4bb4309a43892fbdbc508c081dc2c5614dd92bbae44d"
+    },
+    {
+      "old": "betalens-factor/tools/database_acceptance/execution_cases.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/database_acceptance/execution_cases.py",
+      "kind": "acceptance_script",
+      "before_sha256": "d83a0beb5be019cb264d141fa9196edcd1007bad9a73896a3ba11724ff6dc810",
+      "after_sha256": "d83a0beb5be019cb264d141fa9196edcd1007bad9a73896a3ba11724ff6dc810"
+    },
+    {
+      "old": "betalens-factor/tools/database_acceptance/industry_factor_smoke.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/database_acceptance/industry_factor_smoke.py",
+      "kind": "acceptance_script",
+      "before_sha256": "494f87b2e62f2d0d1c28086714835ad9407a16072e9a9cc53324167258906f86",
+      "after_sha256": "bd11df4493e45ab41256632bc208e27fba659815866691d227a86fa5726cb01d"
+    },
+    {
+      "old": "betalens-factor/tools/database_acceptance/industry_history_verify.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/database_acceptance/industry_history_verify.py",
+      "kind": "acceptance_script",
+      "before_sha256": "7a6f6fc723f5b3c9ab47ab6ee21bad905a4e94ed0f946720896f77e799378a9d",
+      "after_sha256": "7a6f6fc723f5b3c9ab47ab6ee21bad905a4e94ed0f946720896f77e799378a9d"
+    },
+    {
+      "old": "betalens-factor/tools/database_acceptance/industry_start_audit.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/database_acceptance/industry_start_audit.py",
+      "kind": "acceptance_script",
+      "before_sha256": "2f773c50fd96de7fc714f7c7711a1253b17c8cc2bae3e423e51878b603370231",
+      "after_sha256": "2f773c50fd96de7fc714f7c7711a1253b17c8cc2bae3e423e51878b603370231"
+    },
+    {
+      "old": "betalens-factor/tools/database_acceptance/option_audit.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/database_acceptance/option_audit.py",
+      "kind": "acceptance_script",
+      "before_sha256": "943f307b83f90fd50209eeec6002a214c6b17921c1b38c824eff03b112014ed7",
+      "after_sha256": "943f307b83f90fd50209eeec6002a214c6b17921c1b38c824eff03b112014ed7"
+    },
+    {
+      "old": "betalens-factor/tools/database_acceptance/reference_audit.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/database_acceptance/reference_audit.py",
+      "kind": "acceptance_script",
+      "before_sha256": "3be9a55a7878b0bff921d4b83d06f1ba13b6cbfe815a8efcd18d127ecf14c901",
+      "after_sha256": "3be9a55a7878b0bff921d4b83d06f1ba13b6cbfe815a8efcd18d127ecf14c901"
+    },
+    {
+      "old": "betalens-factor/tools/database_acceptance/report.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/database_acceptance/report.py",
+      "kind": "acceptance_script",
+      "before_sha256": "cc4d83761546b07b2c44a56e5a7ae775b2bbdf1de932f129be04d951a9b83369",
+      "after_sha256": "cc4d83761546b07b2c44a56e5a7ae775b2bbdf1de932f129be04d951a9b83369"
+    },
+    {
+      "old": "betalens-factor/tools/database_acceptance/resume_after_html_fix.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/database_acceptance/resume_after_html_fix.py",
+      "kind": "acceptance_script",
+      "before_sha256": "6df37a13b3f0ff2354e8ae560f751ef6ef290be03a141102bc9a77c3f5f0605b",
+      "after_sha256": "58ce1445632cdd269cef742adeb762d32ee41cff294203c844fe76e0e0e0c586"
+    },
+    {
+      "old": "betalens-factor/tools/database_acceptance/run.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/database_acceptance/run.py",
+      "kind": "acceptance_script",
+      "before_sha256": "2bf21ce9defa646f36849bea41a6c7c7e3c8b30aeb4fbdb555b4d86a5db0fca1",
+      "after_sha256": "2bf21ce9defa646f36849bea41a6c7c7e3c8b30aeb4fbdb555b4d86a5db0fca1"
+    },
+    {
+      "old": "betalens-factor/tools/database_acceptance/worker.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/database_acceptance/worker.py",
+      "kind": "acceptance_script",
+      "before_sha256": "7b5c11de3dadc0d05d51b2f7b86e0e76627af50e197e8a5c24165d7bb76dc243",
+      "after_sha256": "3b3a37a6aa1c3889b859b205078df5cab66eb253a5aefab17102f395736106d6"
+    },
+    {
+      "old": "betalens-factor/tools/audit_tushare_inputs.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/core/audit_tushare_inputs.py",
+      "kind": "input_audit",
+      "before_sha256": "3dc132e3d18147fed5fa58dea9353538c997bf3ffa583cd7dfed6680cf9dd637",
+      "after_sha256": "2ab1656c2e52d2949b3a53ac54c97c37726450f1c4e2644f49f17694c396d9e8"
+    },
+    {
+      "old": "betalens/scripts/benchmark_suspension_storage.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/core/benchmark_suspension_storage.py",
+      "kind": "storage_maintenance",
+      "before_sha256": "a9f419012d0818fc588717014fdf48353442fd7f3c463a1b2ccaa601ae27fbd5",
+      "after_sha256": "aa190cf11358bc7f2be7cddd2150f9a6af5c967c754ae075505c31c3c5fad2df"
+    },
+    {
+      "old": "betalens/scripts/preview_suspension_migration.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/core/preview_suspension_migration.py",
+      "kind": "storage_maintenance",
+      "before_sha256": "f2220a7fb375ac929c8970a1fbce479012aff5618f3dae214f1c8c46f6e67e98",
+      "after_sha256": "f9ae07f747d9c6cbc7ba0c17f1d9fdff11829070b8ae5cedf9154b1396fd2f79"
+    },
+    {
+      "old": "betalens-db-manager/tests/test_listing_pause_observations.py",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_listing_pause_observations.py",
+      "kind": "maintenance_test",
+      "before_sha256": "7b20fa3d903ffbb6c4ca436f9bd5679ec57968dca2e7e96d6f5f7e966fad96e1",
+      "after_sha256": "3e3991b6aeeaf4a60907076e8f7c3ec8dbc6102b6b71fa767e2a8c41b6b836f0"
+    },
+    {
+      "old": "betalens-db-manager/tests/test_industry_history.py",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_industry_history.py",
+      "kind": "maintenance_test",
+      "before_sha256": "ffb9024c2020912ba730d5fe2e1b4a11479b257c0cbfe2db515a731043fb5327",
+      "after_sha256": "8fceb0e56641935cb736ad92a1a9df9fcab9dab8fd24f5cd28510a577c5237da"
+    },
+    {
+      "old": "betalens-db-manager/tests/test_nav_repair.py",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_nav_repair.py",
+      "kind": "maintenance_test",
+      "before_sha256": "540970874fa38f3f4ee8262b9e6d82b8a7ea3a03ff08d7a957a73a25646d1935",
+      "after_sha256": "21f322f540598f4ef105b75199bf26a721a7f8865f60dc6d234a0d32809ca237"
+    },
+    {
+      "old": "betalens-db-manager/tests/test_mapping_migration.py",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_mapping_migration.py",
+      "kind": "maintenance_test",
+      "before_sha256": "d22508beb615f6b92559439953e994c0764d50d726a9380ac32ad984157fad78",
+      "after_sha256": "038ae29e49c3c4ff47a834ee61b5567ef592d0782a3ecb445b40d467a26ec447"
+    },
+    {
+      "old": "betalens-db-manager/tests/test_remediation_preview.py",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_remediation_preview.py",
+      "kind": "maintenance_test",
+      "before_sha256": "19665289ec42d92856bc915a0c27df818c22655923c146e588c496dfa07da423",
+      "after_sha256": "8b2bc00ab507047286413c2fe670ee1bf05f88b665d116565bf0d24215cc5109"
+    },
+    {
+      "old": "betalens-db-manager/tests/test_remediation_credential_audit.py",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_remediation_credential_audit.py",
+      "kind": "maintenance_test",
+      "before_sha256": "75d1404b25386a82e53368296eedb91aa4edd4332b996c1af0eaddbcc5a8292b",
+      "after_sha256": "47283d12de9c98f83eb13a0cc5efbe6a2e0c92ea2d5f646dd4aaa4cc1b777b41"
+    },
+    {
+      "old": "betalens-db-manager/tests/test_production_recipe.py",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_production_recipe.py",
+      "kind": "maintenance_test",
+      "before_sha256": "a81802bff49b7aa554101bc6e7baed940079dd567ec93f790dc9c89c5b187e96",
+      "after_sha256": "22f66e3e966e7abf9138acf7b60f1c67c9465bc7e01d814e39afc3e7a3c439c6"
+    },
+    {
+      "old": "betalens-db-manager/tests/test_production_verify_readback.py",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_production_verify_readback.py",
+      "kind": "maintenance_test",
+      "before_sha256": "6f9c5f54131b1ede3d425ac05527ce455a412280b87cab19ab1ce06a5347dd58",
+      "after_sha256": "2f77bab62ade9e2d3c20c7a8526e506bd44899f7995f80513e8d80c95abbb42d"
+    },
+    {
+      "old": "betalens-db-manager/tests/test_ch_repartition.py",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_ch_repartition.py",
+      "kind": "maintenance_test",
+      "before_sha256": "77ff1de4a9320eb17fcf672579914ddc14746ead8726c7d05428de032e327bb8",
+      "after_sha256": "a8b1a07706211a89b470e1f6050803151b46be598fd7e6a608fca0efd211f0b7"
+    },
+    {
+      "old": "betalens-factor/tests/test_acceptance_progress.py",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_acceptance_progress.py",
+      "kind": "maintenance_test",
+      "before_sha256": "7faf8a4b2170607b1dad6d165ee0f6e8caa7ab284f4a4bd0dcaf16478e162e57",
+      "after_sha256": "8fbafc648d8690ca5b74828eff9772bb7d44097cec6db58dd168fa6758ced4f4"
+    },
+    {
+      "old": "betalens/tests/test_datafeed_suspension_backends.py",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_datafeed_suspension_backends.py",
+      "kind": "maintenance_integration_test",
+      "before_sha256": "e8454438e0d2106d34a328703e9777f134531556f014c3f7905f5d65f0e77c33",
+      "after_sha256": "362fdc41d1c23a397aef66dbc1ddd53c00ef19d3c1073cfe9e80535f21f2aaf6"
+    },
+    {
+      "old": "runtime/audits/toolkit-data-revision-inventory-20261203/scan_workspace.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/workspace_audit/scan_workspace.py",
+      "kind": "audit_generator",
+      "before_sha256": "3e68fdad4afece276749ba7e50d7a02b105d558db5e07dfbd1a5108dc4b0f3c7",
+      "after_sha256": "4572c326d51630fa4e3662377b029199789a85a32bc2708b2c6fd094999ac4cd"
+    },
+    {
+      "old": "runtime/audits/toolkit-data-revision-inventory-20261203/build_inventory.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/workspace_audit/build_inventory.py",
+      "kind": "audit_generator",
+      "before_sha256": "4002d8f2ff462907335bbb30eb80be756e8fc2e8963be573cbfd19d85305ae9a",
+      "after_sha256": "aa7ff7c9ce44d3c6f9ddb2c24e1f3daad262f5a43d505c3bb1b20f527ba7b5f4"
+    },
+    {
+      "old": "runtime/audits/toolkit-data-revision-inventory-20261203/build_report.py",
+      "new": "betalens-skills-public/betalens-maintenance/scripts/workspace_audit/build_report.py",
+      "kind": "audit_generator",
+      "before_sha256": "649625a2fdfda5c874a6c6a2dfd3660d8470a7ee1308bdc8fd4d013878d1056a",
+      "after_sha256": "ad1265cf858606f2fd544552bf428dc6b1b77c2c6318788ea5a83439cde821a6"
+    }
+  ],
+  "split_tests": [
+    {
+      "old": "betalens-db-manager/tests/test_industry_version_proof.py::test_quality_correction_preserves_raw_source_and_rejects_hash_tampering",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_industry_version_repair.py"
+    },
+    {
+      "old": "betalens-db-manager/tests/test_suspension_market.py::test_retirement_keeps_unclassified_source_rows",
+      "new": "betalens-skills-public/betalens-maintenance/tests/test_suspension_migration.py"
+    },
+    {
+      "old": "betalens-db-manager/tests/test_ch_repartition.py::test_partition_contract_is_based_on_the_date_business_key",
+      "new": "betalens-db-manager/tests/test_ch_partition_contract.py"
+    }
+  ]
+}
