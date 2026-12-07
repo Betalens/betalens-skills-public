@@ -60,6 +60,8 @@ samples. Inspect them before reuse; they are not general ingestion defaults.
 | `rebuild --confirm-drop` | Destructively drops legacy/target structures; default only previews |
 | `credentials-audit` | Reads existing config/state without constructing the normal service; returns locations and sanitized findings |
 | Acceptance `run`, `worker`, `resume_after_html_fix` | Execute research, spawn workers and write receipts; the HTML continuation is tied to an existing transition artifact |
+| Acceptance `resume_image_trend_after_dataset` | Waits for the identified producer to atomically publish data, checks reviewed source/config hashes, then invokes the native image-trend workflow in its configured output directory; never rebuilds abandoned data |
+| Acceptance `compare_image_trend_execution` | Writes complete bounded comparison configs to external output, runs FP32/layout/BF16 training and inference plus native backtests, and records predictive differences without promoting BF16 automatically |
 
 `retirement_sql` only renders a plan; separate cutover execution changes tables.
 The source-backed nontradability reader and the normal retirement ledger guards
