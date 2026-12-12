@@ -6,7 +6,7 @@ components installed. The skill is not a dependency of those components.
 | Group | Invocation after `scripts/run.py` | Purpose |
 | --- | --- | --- |
 | Maintenance CLI | `manager --env /external/private.env COMMAND` | Former maintenance commands: `migration-preview`, `historical-repair-preview`, `mapping-repair`, `ch-repartition`, `rebuild`, `credentials-audit` |
-| DB scripts | `db-manager TOOL [arguments]` | Announcement repairs, industry extraction/import/correction, sample repair, source/readback audits, initial load, schema/plan migration, query index and performance profile |
+| DB scripts | `db-manager TOOL [arguments]` | One-time trade-status history import (`import_trade_status_history`: preview/execute/rollback), announcement repairs, industry extraction/import/correction, sample repair, source/readback audits, initial load, schema/plan migration, query index and performance profile |
 | Core tools | `core TOOL [arguments]` | Suspension storage preview/benchmark and Tushare research-input audit |
 | Research acceptance | `acceptance TOOL [arguments]` | Database/research acceptance runner and its dependent audits, workers and reports |
 | Workspace audit | `audit TOOL --workspace /checkout/workspace --audit-dir /external/audit` | Static scanner and the original incident inventory/report generators |
@@ -44,6 +44,40 @@ directory outside all source repositories.
 
 ## Mutation boundaries
 
+Trade-status history tools:
+
+- `import_trade_status_history` freezes every month since 2005, checks raw page
+  hashes and independent security histories, then uses the normal governed
+  publication and projection APIs. Online preview binds target heads, accepted
+  events, schema and the PostgreSQL date index. Execution retains its task ID
+  across interruptions and runs monthly coverage acceptance before success.
+  Optional `--through YYYY-MM-DD` binds a later complete-day cutoff to the
+  preview and fills the gap after the archive with a separate normal update
+  task. Retries reuse both task IDs; rollback restores that follow-up first.
+- `verify_trade_status_history --env PATH --end YYYY-MM-DD --output PATH` is
+  read-only against both databases. It verifies natural-day calendars, exact
+  open-day sets, month boundaries, preceding suspension anchors and daily
+  projection equality, and records per-month timings and cross-target hashes.
+- `benchmark_trade_status --output PATH` benchmarks compilation, interval
+  validation and daily expansion with 6000 synthetic securities; it performs
+  no database operations.
+- `benchmark_trade_status_database --env PATH --end YYYY-MM-DD --output PATH`
+  measures populated PostgreSQL/ClickHouse day, security and month queries,
+  retains execution plans, compares sample counts and times trusted monthly
+  browsing. It performs no database mutations.
+- `core probe_trade_status_anchors --env PATH --inventory PATH --through DATE
+  --output PATH` queries unresolved securities backward and forward through
+  `suspend_d`, legacy `suspend` and `daily`, retaining hash-checked raw responses
+  and complete pagination. Optional explicit requests cross-check exact dates
+  and `stock_basic`; alias candidates are queried independently. It creates no
+  database tasks or publications and does not infer historical code ownership.
+- `core verify_governed_status_interfaces --env PATH --output DIRECTORY` checks
+  retained daily projections, public matrix/long/risk queries, deployed manager
+  browsing, and a short standard backtest on both databases. It also compares
+  monthly boundary cases and the full-market day, recording query counts,
+  timings, memory and actual projection provenance. It does not write database
+  rows or start training; acceptance receipts stay in the external output.
+
 The tools retain their original incident-specific date windows and stock
 samples. Inspect them before reuse; they are not general ingestion defaults.
 
@@ -71,3 +105,41 @@ The workspace scanner works on current source. `build_inventory` and
 `build_report` preserve the reviewed incident selection from 2026-12-03 and
 expect that original evidence snapshot. They are historical renderers, not an
 automatic classifier of new code.
+
+`core collect_trade_status_evidence --env PATH --plan PATH --output PATH` archives
+explicit document URLs and read-only Tushare calendar/factor crosschecks. PDF
+extraction uses an existing `pdftotext` or `pypdf`; raw bytes and text are hashed.
+
+`db-manager repair_trade_status_anchors --env PATH --source-plan PATH --output PATH`
+rebuilds source pagination, checks reviewed document assertions, validates old
+suspension context and date-bounded identity routes, and previews exact changed
+daily cells against both current heads. `--execute --preview-hash TOKEN` uses
+the normal immutable monthly workflow and bounded daily projection; retries
+reuse frozen intents. `--verify` checks full affected months and cross-target
+business hashes; `--rollback` invokes the normal guarded inverse and revocation.
+Inputs, documents, mapped source rows and receipts remain outside repositories.
+`--verify --wait-for-execution` can follow completed monthly receipts while the
+publisher continues; it also checks adjacent unchanged months. `--inventory`
+independently counts the whole daily table and reads every corrected cell.
+`db-manager verify_trade_status_repair_service --output PATH` verifies the same
+evidence boundaries through the deployed HTTP query API without database writes.
+
+Trade-status minimal read storage:
+
+- `db-manager migrate_trade_status_facts --env PATH --output DIRECTORY` previews
+  a token-bound migration of existing validated daily facts. `--execute
+  --preview-hash TOKEN` copies the seven-column candidate, compares counts and
+  business hashes for every month, then exchanges names. Stop the manager's
+  writers first. Receipts bind original table identities and recover an
+  interrupted exchange; old tables remain as explicit rollback copies.
+- `db-manager finalize_trade_status_facts --env PATH --output DIRECTORY` saves
+  external YAML backups, aligns the two fixed fact definitions through normal
+  HTTP APIs, requires an empty DDL plan, verifies deployment, and records space
+  and context equality. It changes registry/metadata only after the physical
+  migration; it does not import daily facts.
+- `core benchmark_trade_status_queries --env PATH --output DIRECTORY` measures
+  exact daily reads, sparse date boundaries, full-market dates and bounded
+  history. Reports include first-call and repeated p50/p95 timings. Every
+  repetition executes SQL, with no application result cache. It leaves database
+  buffers intact. `include_context=False` selects three columns from daily
+  facts only; context-enabled calls also read the small per-security table.
