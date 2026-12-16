@@ -42,6 +42,17 @@ YAML definitions and SQLite state must be supplied externally. The performance
 profile renderer writes private configuration copies to `--output`; choose a
 directory outside all source repositories.
 
+`db-manager compare_wind_consensus --wind-dir DIRECTORY --database-config JSON
+--output DIRECTORY` compares three supplied monthly Wind workbooks (profit,
+revenue and EPS, FY1/FY2/FY3) with retained analyst forecasts. Use the existing
+research interpreter with pandas, PyArrow, lxml, psycopg2 and Plotly. It freezes
+a PostgreSQL read-only repeatable-read snapshot, preserves exact source text,
+reconstructs named-institution FY1/FY2 consensus, audits units and coverage,
+and writes a Chinese interactive report plus CSV/Parquet evidence externally.
+FY means observation calendar year plus FY minus one, as confirmed for this
+comparison; no source rows, schemas, task metadata or publications are changed.
+`--render-only` rebuilds the report from existing results without database access.
+
 ## Mutation boundaries
 
 Trade-status history tools:
